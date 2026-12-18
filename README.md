@@ -1,5 +1,5 @@
 # Blazor Examples for Barcode, MRZ and Document Scanning
-This project demonstrates how to utilize the Dynamsoft Capture Vision SDK for detecting **1D/2D barcodes**, **documents**, **MRZ (Machine Readable Zone)**, and more in Blazor applications. Built on Dynamsoft Capture Vision Bundle 3.6, Dynamsoft Document Viewer 5.0 and Dynamic Web TWAIN 19.4.
+This project demonstrates how to utilize the Dynamsoft Capture Vision SDK for detecting **1D/2D barcodes**, **documents**, **MRZ (Machine Readable Zone)**, and more in Blazor applications. Built on Dynamsoft Capture Vision Bundle 3.6, Dynamsoft Document Viewer 5.1 and Dynamic Web TWAIN 19.4.
 
 ## Demo Video
 - **Barcode Reader and Scanner**

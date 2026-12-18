@@ -14,7 +14,7 @@ import {
 // ---------------------------------------------------------------------------
 const DCV_BUNDLE_VERSION = "3.6.6000";
 const DCV_DATA_VERSION = "1.2.2";
-const DDV_VERSION = "5.0.1";
+const DDV_VERSION = "5.1.0";
 const DWT_VERSION = "19.5.0";
 const CDN = "https://cdn.jsdelivr.net/npm/";
 
@@ -358,7 +358,7 @@ async function activateSDK(license) {
 
         cvr = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
 
-        // Dynamsoft Document Viewer 5.0 splits its features into plugins that
+        // Dynamsoft Document Viewer 5.x splits its features into plugins that
         // must be loaded (ddv-plugin-*.js in index.html) and installed before
         // Core.init(). Without the camera plugin, creating a CaptureViewer
         // fails with "The 'camera' plugin is not installed."
@@ -580,7 +580,7 @@ window.jsFunctions = {
             return;
         }
         try {
-            let config = Dynamsoft.DDV.getDefaultUiConfig("editViewer", { includeAnnotationSet: true });
+            let config = Dynamsoft.DDV.getDefaultUiConfig("editViewer");
             let editViewer = new Dynamsoft.DDV.EditViewer({
                 container: containerId,
                 uiConfig: config,
