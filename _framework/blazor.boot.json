@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "BlazorCaptureVision",
   "resources": {
-    "hash": "sha256-D1rQQ+D7pH6ArjvdEaj6TNG/orElLnzVwwidGo3go5s=",
+    "hash": "sha256-XQx0qdHATEF1sFi8Z599Rv/ikttVEtIqpVUEdx1k980=",
     "fingerprinting": {
       "Microsoft.AspNetCore.Components.xurcfkjlin.wasm": "Microsoft.AspNetCore.Components.wasm",
       "Microsoft.AspNetCore.Components.Web.5fnpqqr84r.wasm": "Microsoft.AspNetCore.Components.Web.wasm",
@@ -64,7 +64,7 @@
       "System.Xml.XDocument.fyrsr1skej.wasm": "System.Xml.XDocument.wasm",
       "System.pvl3sv0rb6.wasm": "System.wasm",
       "System.Private.CoreLib.kpnxyhu6uc.wasm": "System.Private.CoreLib.wasm",
-      "BlazorCaptureVision.rufyl5yffr.wasm": "BlazorCaptureVision.wasm",
+      "BlazorCaptureVision.g03lv3kyen.wasm": "BlazorCaptureVision.wasm",
       "dotnet.js": "dotnet.js",
       "dotnet.native.1t8lwibe0f.js": "dotnet.native.js",
       "dotnet.native.ngy2llg0wq.wasm": "dotnet.native.wasm",
@@ -151,7 +151,7 @@
       "System.Xml.ReaderWriter.lu7t89yf39.wasm": "sha256-A4cxJsh7rjCVKmq5lT7QRas1mC+Eau4MIBnFZxGpkE8=",
       "System.Xml.XDocument.fyrsr1skej.wasm": "sha256-h9s/DKd6MiYHMP6n78pxm+RY2CqM+nTkhP2S8K0Ewa8=",
       "System.pvl3sv0rb6.wasm": "sha256-ezYyOdV5UZyKZd1bqnQFVWPhxDJRKyRLdNJD/Wv5oy8=",
-      "BlazorCaptureVision.rufyl5yffr.wasm": "sha256-PTKHEhVrB+OwZyYK1tGB8uhwdzQpiq6wdbPIbLj88uk="
+      "BlazorCaptureVision.g03lv3kyen.wasm": "sha256-gNJqwe2noD2jX8Hw0BRgQeKTN40UIZDne+rLPSj2RFM="
     }
   },
   "cacheBootResources": true,
